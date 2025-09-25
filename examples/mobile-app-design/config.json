@@ -1,0 +1,36 @@
+{
+  "title": "移动应用设计原型",
+  "description": "一款社交移动应用的UI设计原型，展示主要功能界面的设计思路和用户体验流程。",
+  "images": [
+    {
+      "path": "designs/welcome-screen.png",
+      "title": "欢迎页面",
+      "description": "应用启动时的欢迎页面，包含品牌logo和引导动画。"
+    },
+    {
+      "path": "designs/onboarding-1.png",
+      "title": "引导页面 - 第一页",
+      "description": "用户引导流程的第一页，介绍应用的核心价值。"
+    },
+    {
+      "path": "designs/onboarding-2.png",
+      "title": "引导页面 - 第二页",
+      "description": "用户引导流程的第二页，展示主要功能特点。"
+    },
+    {
+      "path": "designs/signup-form.png",
+      "title": "用户注册",
+      "description": "新用户注册界面，包含必要的信息收集表单。"
+    },
+    {
+      "path": "designs/main-feed.png",
+      "title": "主信息流",
+      "description": "应用主界面，显示用户关注的内容信息流。"
+    },
+    {
+      "path": "designs/profile-page.png",
+      "title": "个人主页",
+      "description": "用户个人主页，展示个人信息、发布内容和互动数据。"
+    }
+  ]
+}

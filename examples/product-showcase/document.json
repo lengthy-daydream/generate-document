@@ -1,0 +1,36 @@
+{
+  "title": "智能家居产品展示",
+  "description": "全新智能家居系列产品的功能特点和使用场景展示，包含产品外观、功能演示和应用案例。",
+  "images": [
+    {
+      "path": "photos/product-overview.jpg",
+      "title": "产品全家福",
+      "description": "智能家居系列产品的整体展示，包含智能音箱、智能灯具、智能插座等核心产品。"
+    },
+    {
+      "path": "photos/smart-speaker-detail.jpg",
+      "title": "智能音箱细节",
+      "description": "智能音箱的产品细节展示，突出其简约设计和高品质材质。支持语音控制、音乐播放等功能。"
+    },
+    {
+      "path": "photos/smart-lighting-scene.jpg",
+      "title": "智能照明场景",
+      "description": "智能灯具在客厅环境中的应用场景，展示不同色温和亮度调节效果。"
+    },
+    {
+      "path": "photos/mobile-app-control.jpg",
+      "title": "手机应用控制",
+      "description": "通过专属手机应用控制智能设备的界面展示，用户可以远程管理所有智能家居设备。"
+    },
+    {
+      "path": "photos/voice-interaction.jpg",
+      "title": "语音交互演示",
+      "description": "用户通过语音命令控制智能设备的使用场景，展示自然语言交互的便捷性。"
+    },
+    {
+      "path": "photos/energy-monitoring.jpg",
+      "title": "能耗监控功能",
+      "description": "智能插座的能耗监控功能展示，帮助用户了解和优化家庭用电情况。"
+    }
+  ]
+}
