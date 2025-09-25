@@ -1,15 +1,14 @@
 {
   "name": "universal-image-doc-generator",
   "version": "1.0.0",
-  "description": "通用的图片转Word文档生成工具，支持多项目管理和配置驱动的文档生成",
+  "description": "通用的图片转Word文档生成工具，配置驱动的文档生成",
   "main": "src/index.js",
   "bin": {
-    "img2word": "./src/index.js"
+    "doc-gen": "./src/index.js"
   },
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "node src/index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node src/index.js generate",
+    "generate": "node src/index.js generate"
   },
   "keywords": [
     "word",
@@ -23,9 +22,7 @@
   "dependencies": {
     "docx": "^8.5.0",
     "commander": "^11.1.0",
-    "inquirer": "^8.2.6",
     "fs-extra": "^11.2.0",
-    "path": "^0.12.7",
     "image-size": "^1.0.2",
     "mime-types": "^2.1.35"
   },
